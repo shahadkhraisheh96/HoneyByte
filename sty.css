@@ -1,0 +1,429 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.navbar{
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #f5f5f5;
+    z-index: 9;
+}
+.nav{
+    padding: 10px 10vw;
+    display: flex;
+    justify-content: space-between;
+}
+.brand-logo{
+    height: 60px;
+}
+.nav-items{
+    display: flex;
+    align-items: center;
+}
+.search{
+    width: 500px;
+    display: flex;
+}
+.search-box{
+    width: 80%;
+    height: 40px;
+    padding: 10px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border: 1px solid #d1d1d1;
+    text-transform: capitalize;
+    background: none;
+    color: #a9a9a9;
+    outline: none;
+}
+
+.search-btn{
+    width: 20%;
+    height: 40px;
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background:lightpink;
+    color: #fff;
+    text-transform: capitalize;
+    font-size: 15px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.search-box::placeholder{
+    color: #a9a9a9;
+}
+
+.nav-items a{
+    margin-left: 20px;
+}
+
+.nav-items a img{
+    width: 30px;
+}
+.links-container{
+    width: 100%;
+    display: flex;
+    padding: 10px 10vw;
+    justify-content: center;
+    list-style: none;
+    border-top: 1px solid #d1d1d1;
+}
+
+.link{
+    text-transform: capitalize;
+    padding: 0 10px;
+    margin: 0 5px;
+    text-decoration: none;
+    color:lightpink;
+    opacity: 0.5;
+    transition: .5s;
+}
+
+.link:hover{
+    opacity: 2;
+}
+
+body{
+    background-image: url("https://cdn.shopify.com/s/files/1/0330/3129/1016/products/HC-SolidGreyConcrete-485x290cm_1.jpg?v=1618885304");
+width:100%;
+   background-size:cover;
+    background-position:100%;
+    z-index:10;
+    justify-content: center;
+align-items: center;
+    
+}
+#hero{
+   background-image:url("https://i.dell.com/is/image/DellContent/content/dam/ss2/page-specific/dell-com-landing-page/hero/all-in-one-computer-silver-dell-dt.jpg?fmt=png-alpha&wid=2800&hei=839"); 
+height:60vh;
+width:100%;
+background-size: cover;
+background-position:top 25% right 0;
+padding:0 70px;
+display: flex;
+flex-direction:column;
+text-align:flex-start;
+justify-content: center;
+}
+.sec-p1{
+    padding:40px 80px;
+    
+}
+#feature{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+#feature .fe-box{
+    width:180px;
+    text-align: center;
+    padding:25px 15px;
+    box-shadow:20px 20px 34px rgb(0, 0, 0,0.03);
+    border:1px solid #cce7d0;
+    background-color: #f5f5f5;
+    border-radius:4px;
+    margin:15px 0;
+}
+#feature .fe-box:hover{
+    box-shadow:10px 10px 5px rgb(0, 0, 0,0.03);
+    width:200px;
+}
+#feature .fe-box h6{
+    display: block;
+    padding:9px 8px 6px 8px;
+    line-height:1;
+    border-radius:4px;
+    color: black;
+    background-color:lightgray;
+}
+#feature .fe-box img{
+    width:100%;
+    margin-bottom:10px;
+}
+#pro-1{
+    text-align: center;
+}
+#pro-1 .pro-con{
+    display: flex;
+    justify-content: space-between;
+    padding-top:20px;
+    flex-wrap: wrap;
+
+}
+#pro-1 .pro{
+   width:23%; 
+   min-width:250px;
+   padding: 10px 12px;
+   border:1px solid whitesmoke;
+   border-radius:25px ;
+   cursor: pointer;
+   box-shadow:16px 16px 100px lightgray;
+   background-image: radial-gradient(rgb(199, 199, 199),lightpink);
+   margin:15px 0;
+   position: relative;
+}
+#pro-1 .pro img{
+    width:100%;
+    border-radius:20px ;
+
+}
+#pro-1 .pro .des {
+    text-align:left;
+    padding-left:6px;
+}
+#pro-1 .pro .des span{
+    color:rgb(52, 158, 207);
+    font-size:25px;
+}
+#pro-1 .pro .des h5{
+   
+    color: rgb(15, 37, 59);
+    font-size:16px;
+}
+#pro-1 .pro .cart{
+    width: 40px;
+    height:40px;
+    line-height: 50px;
+    border-radius:50px;
+    background-color: lightgrey;
+    font-weight: 500;
+    color: lightpink;
+    border:1px solid lavender;
+    padding-top:6px;
+    position: absolute;
+    bottom:20px;
+    right:10px;
+}
+
+footer{
+    position:absolute;
+    width: 100%;
+    padding: 30px 50px;
+    padding-bottom: 30px;
+    background:white;
+    bottom: 0;
+    z-index:99;
+}
+.footer-content{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+.footer-content .logo{
+    height: 160px;
+    left: 10px;
+    padding:20px;
+}
+.footer-em{
+    width: 45%;
+    display: flex;
+    justify-content: space-between;
+    color:darkgrey;
+    text-decoration: none;
+
+}
+.ss{
+    bottom:-1px;
+    right:-1px;
+    font-weight: bold;
+color:grey;
+border:2px solid rgb(255, 162, 162);
+text-align: center;
+width: 10em;
+background-color: antiquewhite;
+
+}
+.ss ul{
+    display: none;
+    list-style:none;
+    margin: 0;
+    padding: 0;
+}
+.ss:hover ul{
+    display: block;
+}
+.ss ul li{
+    
+        border-top: 2px solid rgb(255, 162, 162);
+        background-color: antiquewhite ;
+    width:10em;
+
+}
+.ss ul li:hover{
+    background-color: whitesmoke;
+    font-size: x-large;
+    border:2px solid rgb(255, 162, 162);
+
+}
+.ss a{
+text-decoration: none;
+color: palevioletred;
+}
+#pro-d {
+    display: flex;
+    margin-top:20px;
+}
+
+#pro-d .single-p1 {
+width:40%;
+margin-right:50px;
+}
+.group-imgs {
+  display: flex;
+  justify-content: space-between;  
+}
+.img-col{
+    flex-basis: 24%;
+    cursor: pointer;
+}
+#pro-d .sin-pd{
+    width:50%;
+    padding-top:30px;
+}
+#pro-d .sin-pd h5{
+    color:rgb(88, 190, 241);
+    font-size: 20px;
+}
+#pro-d .sin-pd h4{
+    padding:10px 0 10px 0 ;
+    font-size: 25px;
+}
+#pro-d .sin-pd h3{
+    padding:10px 0 10px 0 ;
+    font-size:35px;
+}
+del{
+    color:palevioletred;
+    font-size: medium;
+}
+
+ 
+
+
+
+#pro-d .sin-pd h3 button{
+    background-color: lightpink;
+    color: darkgray;
+    width:100px;
+    height:50px;
+}
+#pro-d .sin-pd h3 button:hover{
+    background-color: lightgrey;
+    color: lightpink;
+}
+.brand{
+    display: none;
+}
+.links-container li:hover .brand{
+display: flex;
+position: absolute;
+background-color: azure;
+
+}
+.brand ul li a {
+text-decoration: none;
+color: lightpink;
+
+}
+
+.links-container li:hover .brand ul{
+    display: block;
+    margin: 10px;
+}
+.links-container li:hover .brand ul li{
+width: 150px;
+padding: 10px;
+border-bottom: 1px dotted #fff;
+background: transparent;
+text-align: center;
+list-style: none;
+}
+.links-container li:hover .brand ul li a:hover{
+    color: deeppink;
+    background-color: lightslategrey;
+} 
+@media print{
+    body{
+        color: black;
+        background-color: aliceblue;
+        font-family: Arial, Helvetica, sans-serif;
+        
+
+        }    }
+        .shopping-cart{
+            width:100%;
+        }
+       .shopping-cart table{
+        background-color: lightgray;
+       margin: 35px;
+        text-align: center;
+        width: 95%;
+    
+        
+      }
+      .shopping-cart table thead th{
+        padding: 10px;
+        font-size: 20px;
+        color:var(--white);
+        background-color: lightpink;
+      }
+      .shopping-cart table tr td{
+        border-bottom: var(--border);
+        padding: 10px;
+        font-size: 20px;
+        color: var(--black);
+      }
+      .shopping-cart table input[type="number"]{
+        border:var(--border);
+        padding: 10px 15px;
+        font-size: 12px;
+        background-color: white;
+        width: 30%;
+        
+      }
+      .shopping-cart table input[type="submit"]{
+        padding: 15px;
+        cursor: pointer;
+        font-size: 45%;
+        background-color: grey;
+        color: black;
+        border-radius: 10px;
+       
+    
+      }
+      .shopping-cart table input[type="submit"]:hover{
+        background-color: lightpink;
+      }
+      .shopping-cart .checkout-btn{
+        text-align: center;
+        border-radius: 10px;
+      }
+      .shopping-cart .checkout-btn a{
+        display:inline-block;
+        width: 200px;
+        height: 50px;
+        font-size: large;
+        padding-top: 10px;
+       
+        outline: none;
+    
+      }
+      .shopping-cart .checkout-btn button a.disabled{
+       pointer-events: none;
+       opacity: .5;
+       user-select: none; 
+      }
+      a{
+        text-decoration: none;
+        color: palevioletred;
+      }

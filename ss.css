@@ -1,0 +1,259 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.navbar{
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #f5f5f5;
+    z-index: 9;
+}
+.nav{
+    padding: 10px 10vw;
+    display: flex;
+    justify-content: space-between;
+}
+.brand-logo{
+    height: 60px;
+}
+.nav-items{
+    display: flex;
+    align-items: center;
+}
+.search{
+    width: 500px;
+    display: flex;
+}
+.search-box{
+    width: 80%;
+    height: 40px;
+    padding: 10px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border: 1px solid #d1d1d1;
+    text-transform: capitalize;
+    background: none;
+    color: #a9a9a9;
+    outline: none;
+}
+.search-btn{
+    width: 20%;
+    height: 40px;
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background:lightpink;
+    color: #fff;
+    text-transform: capitalize;
+    font-size: 15px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.search-box::placeholder{
+    color: #a9a9a9;
+}
+
+.nav-items a{
+    margin-left: 20px;
+}
+
+.nav-items a img{
+    width: 30px;
+}
+.links-container{
+    width: 100%;
+    display: flex;
+    padding: 10px 10vw;
+    justify-content: center;
+    list-style: none;
+    border-top: 1px solid #d1d1d1;
+}
+
+.link{
+    text-transform: capitalize;
+    padding: 0 10px;
+    margin: 0 5px;
+    text-decoration: none;
+    color:lightpink;
+    opacity: 0.5;
+    transition: .5s;
+}
+
+.link:hover{
+    opacity: 2;
+}
+footer{
+    position:absolute;
+    width: 100%;
+    padding: 30px 50px;
+    padding-bottom: 30px;
+    background:white;
+    
+    z-index:99;
+}
+.footer-content{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+.footer-content .logo{
+    height: 160px;
+    left: 10px;
+    padding:20px;
+}
+.footer-em{
+    width: 45%;
+    display: flex;
+    justify-content: space-between;
+    color:darkgrey;
+    text-decoration: none;
+
+}
+.ss{
+    bottom:-1px;
+    right:-1px;
+    font-weight: bold;
+color:grey;
+border:2px solid rgb(255, 162, 162);
+text-align: center;
+width: 10em;
+background-color: antiquewhite;
+
+}
+.ss ul{
+    display: none;
+    list-style:none;
+    margin: 0;
+    padding: 0;
+}
+.ss:hover ul{
+    display: block;
+}
+.ss ul li{
+    
+        border-top: 2px solid rgb(255, 162, 162);
+        background-color: antiquewhite ;
+    width:10em;
+
+}
+.ss ul li:hover{
+    background-color: whitesmoke;
+    font-size: x-large;
+    border:2px solid rgb(255, 162, 162);
+
+}
+.ss a{
+text-decoration: none;
+color: palevioletred;
+}
+body{
+    background-image: url("https://cdn.shopify.com/s/files/1/0330/3129/1016/products/HC-SolidGreyConcrete-485x290cm_1.jpg?v=1618885304");
+    width:100%;
+       background-size:cover;
+        background-position:100%;
+        z-index:10;
+        justify-content: center;
+    align-items: center;
+
+
+
+}
+.contariner{
+    align-items: center;
+    padding-left:20px;
+   }
+   
+   form{
+        text-align: center;
+        display: flex;
+        flex-wrap: wrap;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        align-items: center;
+        background-color: aliceblue;
+        background-size:50%;
+        box-shadow: 4px 6px 4px pink;
+        padding: 50px;
+        margin: 70px;
+        width: 50%;
+        height:50%;
+        position: relative;
+        background-position: center;
+    }
+    .title{
+        color: mediumpurple;
+        margin-bottom: 10px;
+    }
+input{
+    
+    background-color: rgb(244, 192, 200);
+}
+label{
+    color: slategray;
+    font-weight: 100;
+}
+table{
+    background-image: url(https://cdn.shopify.com/s/files/1/0330/3129/1016/products/HC-SolidGreyConcrete-485x290cm_1.jpg?v=1618885304);
+    position:relative ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+  padding: 0.3%;
+    right: 25%;
+    left: 25%;
+    
+    
+    
+}
+:placeholder-shown{
+    text-align: center;
+}
+main{
+    padding: 2%;
+}
+.submit{
+    box-shadow:4px 4px 40px #a9a9a9;
+ font-style: italic;
+    width:100%;
+
+}
+.submit:hover{
+   background-color: #a9a9a9;
+}
+textarea{
+    background-image: radial-gradient(pink,lightpink);
+}
+select{
+    background-color: lightpink;
+    
+    
+}
+.sin-pd table{
+    text-align: center;
+    background-image: radial-gradient(lavender,pink,gray);
+    width:100%;
+}
+.sin-pd table thead{
+background-color: lightpink;
+color:palevioletred;
+}
+
+.sin-pd table thead td{
+text-align: center;
+color: lightcoral;
+
+
+}
+.sin-pd table thead td th{
+color: rgb(174, 78, 110);
+
+}
